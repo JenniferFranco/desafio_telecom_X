@@ -1,4 +1,4 @@
-# README — Informe final: Análisis de Churn (TelecomX LATAM)
+# Análisis de Churn (TelecomX LATAM)
 
 ## Descripción
 Este README acompaña al notebook `TelecomX_LATAM.ipynb` y contiene un resumen claro del trabajo realizado para analizar la evasión de clientes (Churn) en TelecomX LATAM.
